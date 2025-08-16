@@ -1,0 +1,18 @@
+{
+    "name": "SimpleRSS工具",
+    "icon": "icon.png",
+    "version": "1.0",
+    "description": "在AstroBox中填写RSS链接并上传到SimpleRSS中。",
+    "author": "yzl3014",
+    "website": "https://www.bandbbs.cn/resources/3740/",
+    "entry": "main.js",
+    "api_level": 1,
+    "permissions": [
+        "lifecycle",
+        "native",
+        "ui",
+        "interconnect",
+        "thirdpartyapp"
+    ],
+    "additional_files": []
+}
